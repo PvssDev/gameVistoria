@@ -1,0 +1,2047 @@
+{
+  "version": 1,
+  "sourceSheet": "NCP",
+  "totalNcs": 89,
+  "totalCategories": 6,
+  "totalSubgroups": 30,
+  "groups": [
+    {
+      "id": "estrutura-fisica",
+      "name": "Estrutura Física",
+      "description": "Coberturas, fachadas, pisos, muros, mobiliário, jardins e áreas construídas.",
+      "icon": "Building2",
+      "color": "amber"
+    },
+    {
+      "id": "acessibilidade",
+      "name": "Acessibilidade",
+      "description": "Rampas, piso tátil, banheiros acessíveis, elevadores, vagas e circulação inclusiva.",
+      "icon": "Accessibility",
+      "color": "sky"
+    },
+    {
+      "id": "sistemas-tecnicos",
+      "name": "Sistemas Técnicos",
+      "description": "Elétrica, iluminação, CFTV, painéis eletrônicos, som, climatização e redes.",
+      "icon": "Cpu",
+      "color": "violet"
+    },
+    {
+      "id": "saneamento",
+      "name": "Saneamento",
+      "description": "Água potável, caixa d'água, sanitários, esgoto, drenagem pluvial e coleta de resíduos.",
+      "icon": "Droplets",
+      "color": "teal"
+    },
+    {
+      "id": "seguranca-operacional",
+      "name": "Segurança Operacional",
+      "description": "Combate a incêndio, rotas de fuga, controle de tráfego, SPDA e proteção dos usuários.",
+      "icon": "ShieldAlert",
+      "color": "rose"
+    },
+    {
+      "id": "outros",
+      "name": "Outros",
+      "description": "Serviços de apoio ao passageiro, alimentação, atendimento e gestão administrativa.",
+      "icon": "Layers",
+      "color": "slate"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1-seguranca",
+      "name": "1. SEGURANÇA",
+      "originalNcCount": 11
+    },
+    {
+      "id": "2-infraestrutura",
+      "name": "2. INFRAESTRUTURA",
+      "originalNcCount": 31
+    },
+    {
+      "id": "3-equipamento-padrao",
+      "name": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 22
+    },
+    {
+      "id": "4-equipamento-padrao-seguranca",
+      "name": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalNcCount": 17
+    },
+    {
+      "id": "5-servicos-de-apoio-ao-usuario",
+      "name": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 5
+    },
+    {
+      "id": "6-administracao-e-governanca-do-terminal",
+      "name": "6. ADMINISTRAÇÃO E GOVERNANÇA DO TERMINAL",
+      "originalNcCount": 3
+    }
+  ],
+  "subgroups": [
+    {
+      "id": "1-1-instalacoes-eletricas-exteriores",
+      "name": "1.1 Instalações Elétricas Exteriores",
+      "originalCategory": "1. SEGURANÇA",
+      "originalNcCount": 1
+    },
+    {
+      "id": "1-1-rede-contra-incendio",
+      "name": "1.1 Rede Contra Incêndio",
+      "originalCategory": "1. SEGURANÇA",
+      "originalNcCount": 8
+    },
+    {
+      "id": "1-2-sistema-de-controle-e-informacoes-ao-usuario",
+      "name": "1.2 Sistema de controle e informações ao usuário",
+      "originalCategory": "1. SEGURANÇA",
+      "originalNcCount": 2
+    },
+    {
+      "id": "2-1-coberturas-e-teto",
+      "name": "2.1 Coberturas e teto",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 7
+    },
+    {
+      "id": "2-10-coleta-de-residuos",
+      "name": "2.10 Coleta de Resíduos",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 3
+    },
+    {
+      "id": "2-2-fachadas-e-muros",
+      "name": "2.2 Fachadas e Muros",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 4
+    },
+    {
+      "id": "2-3-pavimento-piso",
+      "name": "2.3 Pavimento/Piso",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 4
+    },
+    {
+      "id": "2-4-manutencao-de-jardins",
+      "name": "2.4 Manutenção de jardins",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 2
+    },
+    {
+      "id": "2-5-revestimento",
+      "name": "2.5 Revestimento",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 3
+    },
+    {
+      "id": "2-6-acessos-e-circulacao-interna",
+      "name": "2.6 Acessos e circulação interna",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 3
+    },
+    {
+      "id": "2-6-iluminacao-exterior",
+      "name": "2.6 Iluminação Exterior",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 1
+    },
+    {
+      "id": "2-7-mobiliario",
+      "name": "2.7 Mobiliário",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 1
+    },
+    {
+      "id": "2-8-cercas-perimetrais",
+      "name": "2.8 Cercas perimetrais",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 1
+    },
+    {
+      "id": "2-9-aguas-chuva-e-de-superficie",
+      "name": "2.9 Águas chuva e de superfície",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalNcCount": 2
+    },
+    {
+      "id": "3-1-instalacoes-eletricas-exteriores",
+      "name": "3.1 Instalações elétricas exteriores",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "3-1-instalacoes-sanitarias",
+      "name": "3.1 Instalações sanitárias",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 5
+    },
+    {
+      "id": "3-2-acessos-e-circulacao-area-externa",
+      "name": "3.2 Acessos e Circulação (área externa)",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 6
+    },
+    {
+      "id": "3-3-instalacao-de-climatizacao-exaustores",
+      "name": "3.3 Instalação de climatização/exaustores",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 2
+    },
+    {
+      "id": "3-4-sistema-de-controle-e-informacoes-ao-usuario",
+      "name": "3.4 Sistema de controle e informações ao usuário",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 7
+    },
+    {
+      "id": "3-5-equipamentos-de-deslocamento-horizontal-e-vertical",
+      "name": "3.5 Equipamentos de deslocamento (horizontal e vertical)",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "4-1-instalacoes-sanitarias-exteriores-agua",
+      "name": "4.1 Instalações Sanitárias Exteriores (Água)",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalNcCount": 1
+    },
+    {
+      "id": "4-2-instalacoes-eletricas-normal-e-de-emergencia",
+      "name": "4.2 Instalações elétricas normal e de emergência",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalNcCount": 7
+    },
+    {
+      "id": "4-3-instalacoes-sanitarias-exteriores-esgoto",
+      "name": "4.3 Instalações Sanitárias Exteriores (Esgoto)",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalNcCount": 3
+    },
+    {
+      "id": "4-4-comunicacao-planta-telefonica-monitoracao-e-cftv",
+      "name": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalNcCount": 6
+    },
+    {
+      "id": "5-1-guarda-volumes",
+      "name": "5.1 Guarda-Volumes",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "5-2-servico-de-informacao",
+      "name": "5.2 Serviço de Informação",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "5-3-bebedouros",
+      "name": "5.3 Bebedouros",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "5-4-alimentacao-e-conveniencia",
+      "name": "5.4 Alimentação e Conveniência",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "5-5-estacionamento-e-acessibilidade",
+      "name": "5.5 Estacionamento e acessibilidade",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalNcCount": 1
+    },
+    {
+      "id": "6-1-gestao-do-terminal-concedido",
+      "name": "6.1 Gestão do Terminal Concedido",
+      "originalCategory": "6. ADMINISTRAÇÃO E GOVERNANÇA DO TERMINAL",
+      "originalNcCount": 3
+    }
+  ],
+  "ncs": [
+    {
+      "id": "NC-001",
+      "rowNumber": 2,
+      "text": "Ausência de laudo para sistema de proteção contra descargas elétricas (SPDA)",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Instalações Elétricas Exteriores",
+      "sector": "Subestação e Área Externa",
+      "sceneDescription": "Na área externa próxima ao bloco técnico do terminal, o fiscal solicita o documento atualizado que atesta a inspeção do sistema de para-raios e descargas atmosféricas, mas a pasta de conformidade está vazia.",
+      "imagePath": "/images/nc/nc-001.jpg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.9",
+        "propSocicam": "1.A.9",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-002",
+      "rowNumber": 3,
+      "text": "Ausência de Auto de Vistoria do Corpo de Bombeiros (AVCB) válido.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Administração e Segurança",
+      "sceneDescription": "No posto de controle do terminal rodoviário, o quadro de documentos obrigatórios apresenta o certificado de vistoria dos bombeiros vencido há meses, sem protocolo de renovação vigente.",
+      "imagePath": "/images/nc/nc-002.jpg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11",
+        "propSocicam": "1.A.11",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-003",
+      "rowNumber": 4,
+      "text": "Hidrantes externos ou internos sem pressão.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Plataformas de Embarque",
+      "sceneDescription": "Durante o teste de campo próximo à plataforma central, o abrigo de combate a incêndio é aberto e verifica-se que a tubulação do hidrante não possui pressão de água suficiente na linha.",
+      "imagePath": "/images/nc/nc-003.jpg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.10",
+        "propSocicam": "1.A.10",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-004",
+      "rowNumber": 5,
+      "text": "Hidrante com mangueira danificada, incompleta ou sem esguicho.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Plataformas de Embarque",
+      "sceneDescription": "Ao inspecionar a caixa vermelha de hidrante junto à área de embarque, a mangueira aparece rasgada nas dobras e sem o bico esguicho acoplado.",
+      "imagePath": "/images/nc/nc-004.jpg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11",
+        "propSocicam": "1.A.11",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-005",
+      "rowNumber": 6,
+      "text": "Extintores vencidos ou ausentes.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Corredores e Plataformas",
+      "sceneDescription": "Preso ao pilar de uma das plataformas de ônibus, o extintor de incêndio está com o prazo de recarga vencido no selo e o ponteiro do manômetro na faixa vermelha.",
+      "imagePath": "/images/nc/nc-005.jpg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11",
+        "propSocicam": "1.A.11",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-006",
+      "rowNumber": 7,
+      "text": "Extintores com tipo inadequado para o risco.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Sala Técnica e Painéis",
+      "sceneDescription": "Ao lado do quadro elétrico principal do terminal, foi instalado um extintor de água pressurizada em vez de equipamento indicado para risco elétrico.",
+      "imagePath": "/images/nc/nc-006.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11.2",
+        "propSocicam": "1.A.11.2",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-007",
+      "rowNumber": 8,
+      "text": "Instalação de extintores de incêndio em desacordo com as normas da ABNT.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Corredores de Circulação",
+      "sceneDescription": "Um extintor do saguão foi fixado alto demais na parede, sem placa de sinalização superior e com uma lixeira bloqueando o acesso direto.",
+      "imagePath": "/images/nc/nc-007.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.6.2",
+        "propSocicam": "1.B.4.5",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-008",
+      "rowNumber": 9,
+      "text": "Sistema de alarme contra incêndio (sonoro/visual) com falhas.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Saguão Central",
+      "sceneDescription": "Ao acionar o teste na central de alarme de emergência do terminal, a sirene não emite som e os sinalizadores visuais permanecem apagados.",
+      "imagePath": "/images/nc/nc-008.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11.1",
+        "propSocicam": "1.A.11.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-009",
+      "rowNumber": 10,
+      "text": "Ausência de detectores de fumaça em áreas críticas.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.1 Rede Contra Incêndio",
+      "sector": "Áreas Técnicas e Depósitos",
+      "sceneDescription": "No teto da sala técnica e do almoxarifado do terminal, há pontos previstos para sensores de fumaça apenas com a fiação solta e nenhum detector instalado.",
+      "imagePath": "/images/nc/nc-009.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.11",
+        "propSocicam": "1.A.11",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-010",
+      "rowNumber": 11,
+      "text": "Sinalização de rotas de fuga inadequada ou ausente.",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.2 Sistema de controle e informações ao usuário",
+      "sector": "Saguão e Saídas",
+      "sceneDescription": "No corredor principal de saída do terminal, não há setas fotoluminescentes visíveis indicando o caminho seguro até a saída de emergência.",
+      "imagePath": "/images/nc/nc-010.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.6",
+        "propSocicam": "1.B.5",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-011",
+      "rowNumber": 12,
+      "text": "Sinalização de segurança não atende aos padrões da ABNT (NBR 13434).",
+      "originalCategory": "1. SEGURANÇA",
+      "originalSubgroup": "1.2 Sistema de controle e informações ao usuário",
+      "sector": "Corredores Internos",
+      "sceneDescription": "As placas de saída e orientação de emergência instaladas no terminal têm tamanho reduzido, cores desbotadas e não seguem o padrão visual normativo.",
+      "imagePath": "/images/nc/nc-011.svg",
+      "metadata": {
+        "tipo": "SEG",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.6",
+        "propSocicam": "1.B.5",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-012",
+      "rowNumber": 13,
+      "text": "Corrosão em estruturas metálicas.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Cobertura das Plataformas",
+      "sceneDescription": "Olhando para o alto da cobertura metálica sobre as baias dos ônibus, diversas treliças e vigas de aço apresentam manchas avançadas de ferrugem e descascamento.",
+      "imagePath": "/images/nc/nc-012.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.1.1",
+        "propSocicam": "1.A.1.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-013",
+      "rowNumber": 14,
+      "text": "Telha estrutura com trinca ou quebrada.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Cobertura das Plataformas",
+      "sceneDescription": "Uma fileira de telhas na cobertura da plataforma 2 exibe uma grande rachadura longitudinal e um canto quebrado permitindo a entrada de luz e chuva.",
+      "imagePath": "/images/nc/nc-013.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.1",
+        "propSocicam": "1.A.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-014",
+      "rowNumber": 15,
+      "text": "Cobertura com desgaste (buracos, fissuras, etc).",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Cobertura Principal",
+      "sceneDescription": "A cobertura translúcida do terminal apresenta furos e fissuras causados pelo desgaste do tempo, gotejando sobre a área de espera em dias de chuva.",
+      "imagePath": "/images/nc/nc-014.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.1",
+        "propSocicam": "1.A.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-015",
+      "rowNumber": 16,
+      "text": "Cobertura com peças soltas ou risco de desprendimento.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Cobertura das Plataformas",
+      "sceneDescription": "Na borda do telhado próximo ao acesso dos passageiros, duas chapas de acabamento da cobertura estão parcialmente soltas, balançando com o vento.",
+      "imagePath": "/images/nc/nc-015.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.1",
+        "propSocicam": "1.A.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-016",
+      "rowNumber": 17,
+      "text": "Infiltrações no teto.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Saguão Interno",
+      "sceneDescription": "O forro interno da sala de espera apresenta grandes manchas escuras de umidade e água pingando no piso durante o período chuvoso.",
+      "imagePath": "/images/nc/nc-016.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.1.1",
+        "propSocicam": "1.B.1.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-017",
+      "rowNumber": 18,
+      "text": "Rachaduras ou trincas no teto.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Saguão Interno",
+      "sceneDescription": "A laje do teto da área interna exibe trincas extensas atravessando a superfície de concreto acima da área de circulação.",
+      "imagePath": "/images/nc/nc-017.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.1.1",
+        "propSocicam": "1.B.1.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-018",
+      "rowNumber": 19,
+      "text": "Pintura desgastada no teto (interior dos edfícios)",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.1 Coberturas e teto",
+      "sector": "Saguão e Bilheterias",
+      "sceneDescription": "No interior do prédio administrativo e das bilheterias, a tinta do teto está descascando em vários pontos, deixando o reboco aparente.",
+      "imagePath": "/images/nc/nc-018.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.1.2",
+        "propSocicam": "1.B.1.2",
+        "criticidade": "Leve",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-019",
+      "rowNumber": 20,
+      "text": "Presença de entulho ou resto de obra",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.10 Coleta de Resíduos",
+      "sector": "Pátio e Entorno",
+      "sceneDescription": "Nos fundos do terminal, próximo ao estacionamento operacional, há sacos de cimento endurecido, tijolos quebrados e restos de reforma acumulados no chão.",
+      "imagePath": "/images/nc/nc-019.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.13",
+        "propSocicam": "1.A.13",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-020",
+      "rowNumber": 21,
+      "text": "Acúmulo de lixo ou ausência de coleta regular.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.10 Coleta de Resíduos",
+      "sector": "Plataformas e Entorno",
+      "sceneDescription": "As lixeiras do terminal estão transbordando e há sacos de lixo rasgados acumulados ao lado dos contêineres sem recolhimento regular.",
+      "imagePath": "/images/nc/nc-020.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.13.1",
+        "propSocicam": "1.A.13.1",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-021",
+      "rowNumber": 22,
+      "text": "Abrigo de resíduos inadequado, sem piso ou tampa.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.10 Coleta de Resíduos",
+      "sector": "Área de Resíduos",
+      "sceneDescription": "O depósito externo de lixo do terminal funciona sobre terra batida, sem piso lavável e sem cobertura ou tampa nos recipientes.",
+      "imagePath": "/images/nc/nc-021.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.13.1",
+        "propSocicam": "1.A.13.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-022",
+      "rowNumber": 23,
+      "text": "Fachada ou muro com revestimento ou pintura desgastados",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.2 Fachadas e Muros",
+      "sector": "Fachada Principal",
+      "sceneDescription": "A parede externa da entrada principal do terminal está com a pintura fortemente desbotada, manchas de sujeira e partes do revestimento se soltando.",
+      "imagePath": "/images/nc/nc-022.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.2",
+        "propSocicam": "1.A.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": "2 anos"
+      }
+    },
+    {
+      "id": "NC-023",
+      "rowNumber": 24,
+      "text": "Vidraça de Fachada suja, quebrada ou ausente",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.2 Fachadas e Muros",
+      "sector": "Fachada Principal",
+      "sceneDescription": "Na fachada envidraçada da entrada do terminal, uma das folhas de vidro está trincada e suja, comprometendo a aparência e a vedação.",
+      "imagePath": "/images/nc/nc-023.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.2",
+        "propSocicam": "1.A.2",
+        "criticidade": "Leve",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-024",
+      "rowNumber": 25,
+      "text": "Infiltrações nas colunas ou revestimentos (fachada).",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.2 Fachadas e Muros",
+      "sector": "Fachada e Pilares",
+      "sceneDescription": "Os pilares externos da fachada apresentam marcas contínuas de infiltração de água da chuva escorrendo pela base e estufando o acabamento.",
+      "imagePath": "/images/nc/nc-024.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.2",
+        "propSocicam": "1.A.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "15",
+        "manutencaoPreventiva": "1 ano"
+      }
+    },
+    {
+      "id": "NC-025",
+      "rowNumber": 26,
+      "text": "Pintura desgastada de muros (interior dos edfícios)",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.2 Fachadas e Muros",
+      "sector": "Corredores Internos",
+      "sceneDescription": "Nas paredes internas próximas às bilheterias e corredores, a pintura apresenta desgaste intenso, riscos e manchas na altura dos passageiros.",
+      "imagePath": "/images/nc/nc-025.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.2",
+        "propSocicam": "1.B.2.2",
+        "criticidade": "Leve",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-026",
+      "rowNumber": 27,
+      "text": "Desgaste ou má conservação de pisos.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.3 Pavimento/Piso",
+      "sector": "Saguão e Plataformas",
+      "sceneDescription": "O piso cerâmico da área de circulação está bastante gasto pelo fluxo de passageiros, com peças foscas, lascadas e rejunte deteriorado.",
+      "imagePath": "/images/nc/nc-026.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.3",
+        "propSocicam": "1.B.3",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "15",
+        "manutencaoPreventiva": "6 meses"
+      }
+    },
+    {
+      "id": "NC-027",
+      "rowNumber": 28,
+      "text": "Pavimento com buracos ou irregularidades.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.3 Pavimento/Piso",
+      "sector": "Pátio e Acessos",
+      "sceneDescription": "No pavimento da área de circulação externa, há buracos abertos e desníveis acentuados que dificultam o caminhar dos usuários.",
+      "imagePath": "/images/nc/nc-027.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.3.2",
+        "propSocicam": "1.A.3.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-028",
+      "rowNumber": 29,
+      "text": "Desgaste do pavimento e/ou afundamentos e/ou pavimento desagregando",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.3 Pavimento/Piso",
+      "sector": "Pista de Ônibus",
+      "sceneDescription": "Na pista de rolamento das baias, o asfalto apresenta afundamentos visíveis nas trilhas das rodas dos ônibus e pedras soltas se desagregando.",
+      "imagePath": "/images/nc/nc-028.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.3.2",
+        "propSocicam": "1.A.3.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "30",
+        "manutencaoPreventiva": "1 ano"
+      }
+    },
+    {
+      "id": "NC-029",
+      "rowNumber": 30,
+      "text": "Piso/pavimento da plataforma com trincas e fissuras.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.3 Pavimento/Piso",
+      "sector": "Plataformas de Embarque",
+      "sceneDescription": "Ao longo da plataforma de embarque, o piso de concreto mostra longas fissuras e rachaduras abertas próximo ao meio-fio.",
+      "imagePath": "/images/nc/nc-029.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.3",
+        "propSocicam": "1.A.3",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-030",
+      "rowNumber": 31,
+      "text": "Presença de pragas (baratas, pombos, roedores).",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.4 Manutenção de jardins",
+      "sector": "Jardins e Áreas Comuns",
+      "sceneDescription": "Nos canteiros externos e próximo à área de alimentação, foram avistados ninhos de pombos e rastros de roedores e baratas.",
+      "imagePath": "/images/nc/nc-030.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.4.6",
+        "propSocicam": "1.A.4.6",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-031",
+      "rowNumber": 32,
+      "text": "Áreas externas com vegetação mato alto.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.4 Manutenção de jardins",
+      "sector": "Jardins e Perímetro",
+      "sceneDescription": "Os canteiros e gramados ao redor do terminal estão com mato muito alto, encobrindo placas baixas e invadindo a calçada.",
+      "imagePath": "/images/nc/nc-031.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.4.1",
+        "propSocicam": "1.A.4.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-032",
+      "rowNumber": 33,
+      "text": "Deslocamento de revestimentos.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.5 Revestimento",
+      "sector": "Paredes e Pilares",
+      "sceneDescription": "Diversas placas de revestimento cerâmico na parede lateral do saguão estão descolando e algumas já caíram no chão.",
+      "imagePath": "/images/nc/nc-032.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.4",
+        "propSocicam": "1.B.2.4",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-033",
+      "rowNumber": 34,
+      "text": "Desgaste do Revestimento. (Pilares, Vigas, Paredes, etc.)",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.5 Revestimento",
+      "sector": "Pilares e Vigas",
+      "sceneDescription": "Os pilares e paredes de passagem dos passageiros exibem revestimento quebrado nos cantos e desgaste acentuado pelo impacto constante.",
+      "imagePath": "/images/nc/nc-033.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.4",
+        "propSocicam": "1.B.2.4",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "30",
+        "manutencaoPreventiva": "1 ano"
+      }
+    },
+    {
+      "id": "NC-034",
+      "rowNumber": 35,
+      "text": "Revestimento deteriorado com ferragem com exposta.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.5 Revestimento",
+      "sector": "Estrutura de Concreto",
+      "sceneDescription": "Na base de um pilar estrutural da plataforma, o concreto se rompeu deixando as barras de aço enferrujadas totalmente à mostra.",
+      "imagePath": "/images/nc/nc-034.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.4",
+        "propSocicam": "1.B.2.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-035",
+      "rowNumber": 36,
+      "text": "Oxidação dos corrimãos e gradis",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.6 Acessos e circulação interna",
+      "sector": "Escadas e Passarelas",
+      "sceneDescription": "Os corrimãos metálicos e guarda-corpos da escada de acesso estão com ferrugem visível e pontos ásperos ao toque.",
+      "imagePath": "/images/nc/nc-035.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.4",
+        "propSocicam": "1.B.2.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-036",
+      "rowNumber": 37,
+      "text": "Vidraças precisando de limpeza",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.6 Acessos e circulação interna",
+      "sector": "Saguão Interno",
+      "sceneDescription": "Os painéis internos de vidro que separam a sala de espera das plataformas estão cobertos por poeira, marcas de mãos e manchas opacas.",
+      "imagePath": "/images/nc/nc-036.jpg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.5",
+        "propSocicam": "1.B.2.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-037",
+      "rowNumber": 38,
+      "text": "Portas, janelas e/ou grades internas danificadas.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.6 Acessos e circulação interna",
+      "sector": "Acessos Internos",
+      "sceneDescription": "Uma porta interna da área operacional está com a dobradiça solta e a grade metálica adjacente encontra-se empenada.",
+      "imagePath": "/images/nc/nc-037.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.2.5",
+        "propSocicam": "1.B.2.5",
+        "criticidade": "Leve",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-038",
+      "rowNumber": 39,
+      "text": "Iluminação externa deficitária.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.6 Iluminação Exterior",
+      "sector": "Área Externa e Pátio",
+      "sceneDescription": "Ao anoitecer no acesso externo do terminal, vários postes estão apagados deixando a calçada e o pátio em penumbra.",
+      "imagePath": "/images/nc/nc-038.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.6",
+        "propSocicam": "1.A.6",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-039",
+      "rowNumber": 40,
+      "text": "Mobiliário danificado (bancos, cadeiras, balcões, Portas).",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.7 Mobiliário",
+      "sector": "Sala de Espera",
+      "sceneDescription": "Na área de descanso dos passageiros, um conjunto de longarinas está com assentos quebrados e outro banco apresenta pés soltos.",
+      "imagePath": "/images/nc/nc-039.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.6",
+        "propSocicam": "1.B.6",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "15",
+        "manutencaoPreventiva": "6 meses"
+      }
+    },
+    {
+      "id": "NC-040",
+      "rowNumber": 41,
+      "text": "Gradis sujos e/ou apresentando desgastes",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.8 Cercas perimetrais",
+      "sector": "Perímetro Externo",
+      "sceneDescription": "O gradil metálico que cerca o perímetro do terminal está encardido, com partes amassadas e tinta descascando.",
+      "imagePath": "/images/nc/nc-040.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.7",
+        "propSocicam": "1.A.7",
+        "criticidade": "Não informada",
+        "prazoRecomendadoDias": "",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-041",
+      "rowNumber": 42,
+      "text": "Poças de água acumulada.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.9 Águas chuva e de superfície",
+      "sector": "Pátio e Plataformas",
+      "sceneDescription": "Mesmo após o fim da chuva, grandes poças de água permanecem acumuladas na calçada e próximo à entrada das plataformas, obrigando os passageiros a desviar.",
+      "imagePath": "/images/nc/nc-041.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.12",
+        "propSocicam": "1.A.12",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-042",
+      "rowNumber": 43,
+      "text": "Aterramento inadequado ou inexistente.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações elétricas exteriores",
+      "sector": "Área Técnica Externa",
+      "sceneDescription": "Na inspeção dos postes e quadros externos, nota-se que os cabos de aterramento estão desconectados da haste ou inexistentes.",
+      "imagePath": "/images/nc/nc-042.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.9",
+        "propSocicam": "1.A.9",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-043",
+      "rowNumber": 44,
+      "text": "Sanitários danificados ou sem manutenção",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações sanitárias",
+      "sector": "Sanitários",
+      "sceneDescription": "Dentro do banheiro público do terminal, uma cabine está interditada com válvula quebrada e torneira arrancada da pia.",
+      "imagePath": "/images/nc/nc-043.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.1",
+        "propSocicam": "1.B.4.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "15",
+        "manutencaoPreventiva": "6 meses"
+      }
+    },
+    {
+      "id": "NC-044",
+      "rowNumber": 45,
+      "text": "Sanitários sujos ou sem abastecimento de água.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações sanitárias",
+      "sector": "Sanitários",
+      "sceneDescription": "Os sanitários apresentam piso molhado e sujo, além de falta total de água nas descargas e nas torneiras das pias.",
+      "imagePath": "/images/nc/nc-044.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.1",
+        "propSocicam": "1.B.4.1",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-045",
+      "rowNumber": 46,
+      "text": "Banheiro acessível fora das normas da ABNT 9040 (sem barras, espaço de giro insuficiente ou louças inadequadas).",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações sanitárias",
+      "sector": "Sanitário Acessível",
+      "sceneDescription": "O banheiro destinado a pessoas com deficiência não possui barras de apoio laterais nem espaço suficiente para giro de cadeira de rodas, e o vaso está em altura inadequada.",
+      "imagePath": "/images/nc/nc-045.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.1",
+        "propSocicam": "1.B.4.1",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-046",
+      "rowNumber": 47,
+      "text": "Sanitários sujos ou sem materiais (sabonete, papel, etc.).",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações sanitárias",
+      "sector": "Sanitários",
+      "sceneDescription": "Nos lavatórios do banheiro masculino e feminino, os dispensadores de sabonete líquido e os suportes de papel toalha estão completamente vazios e o local precisa de limpeza.",
+      "imagePath": "/images/nc/nc-046.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.1.3",
+        "propSocicam": "1.B.4.1.3",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "15",
+        "manutencaoPreventiva": "6 meses"
+      }
+    },
+    {
+      "id": "NC-047",
+      "rowNumber": 48,
+      "text": "Espelho Oxidado",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.1 Instalações sanitárias",
+      "sector": "Sanitários",
+      "sceneDescription": "O espelho fixado acima das pias do sanitário apresenta bordas escuras e manchas extensas de oxidação que distorcem o reflexo.",
+      "imagePath": "/images/nc/nc-047.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.1.3",
+        "propSocicam": "1.B.4.1.3",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-048",
+      "rowNumber": 49,
+      "text": "Desníveis (meio-fio) com pintura desgastada ou sem sinalização.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Acessos Externos",
+      "sceneDescription": "A borda do meio-fio na área de travessia e embarque externo está sem faixa amarela de destaque, dificultando perceber o degrau.",
+      "imagePath": "/images/nc/nc-048.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5",
+        "propSocicam": "1.A.5",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "30",
+        "manutencaoPreventiva": "1 ano"
+      }
+    },
+    {
+      "id": "NC-049",
+      "rowNumber": 50,
+      "text": "Ausência de faixa de pedestre, lombadas ou sinalização.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Acessos Externos",
+      "sceneDescription": "Na via de entrada dos ônibus e carros próxima ao terminal, os pedestres atravessam sem faixa pintada no asfalto nem placas de alerta ou lombadas.",
+      "imagePath": "/images/nc/nc-049.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5.2",
+        "propSocicam": "1.A.5.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-050",
+      "rowNumber": 51,
+      "text": "Estacionamento sem marcação ou fora do padrão.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Estacionamento",
+      "sceneDescription": "A área externa de estacionamento do terminal está com as faixas das vagas apagadas e carros parados fora de alinhamento.",
+      "imagePath": "/images/nc/nc-050.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5",
+        "propSocicam": "1.A.15",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-051",
+      "rowNumber": 52,
+      "text": "Rampas fora da inclinação normativa (NBR 9050).",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Acessos e Rampas",
+      "sceneDescription": "A rampa de acesso para cadeirantes na entrada lateral é visivelmente íngreme demais e sem patamares adequados de descanso.",
+      "imagePath": "/images/nc/nc-051.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5",
+        "propSocicam": "1.A.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-052",
+      "rowNumber": 53,
+      "text": "Falta de manutenção (ou ausência) de sinalização tátil (NBR 9050) e visual.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Plataformas e Saguão",
+      "sceneDescription": "O trajeto da entrada até as bilheterias e plataformas não possui piso tátil direcional e de alerta contínuo para orientação de pessoas com deficiência visual.",
+      "imagePath": "/images/nc/nc-052.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5",
+        "propSocicam": "1.A.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-053",
+      "rowNumber": 54,
+      "text": "Falta de vagas reservadas para PCD ou vaga sem dimensão regulamentar no estacionamento (NBR 9050).",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.2 Acessos e Circulação (área externa)",
+      "sector": "Estacionamento",
+      "sceneDescription": "No estacionamento do terminal, não há vagas demarcadas com o símbolo internacional de acesso nem largura extra para embarque de cadeirantes.",
+      "imagePath": "/images/nc/nc-053.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.5",
+        "propSocicam": "1.A.15",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-054",
+      "rowNumber": 55,
+      "text": "Salas de espera sem climatização ou ventilação inadequada.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.3 Instalação de climatização/exaustores",
+      "sector": "Sala de Espera",
+      "sceneDescription": "A sala de embarque fechada está abafada e quente, sem aparelhos de ar-condicionado funcionando ou ventilação mecânica suficiente.",
+      "imagePath": "/images/nc/nc-054.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.3",
+        "propSocicam": "1.B.4.3",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-055",
+      "rowNumber": 56,
+      "text": "Ar-condicionado com filtro sem manutenção.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.3 Instalação de climatização/exaustores",
+      "sector": "Sala de Espera",
+      "sceneDescription": "Ao abrir a tampa frontal do aparelho de ar-condicionado da sala de espera, os filtros estão cobertos por uma espessa camada de poeira.",
+      "imagePath": "/images/nc/nc-055.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.3",
+        "propSocicam": "1.B.4.3",
+        "criticidade": "Leve",
+        "prazoRecomendadoDias": "60-90",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-056",
+      "rowNumber": 57,
+      "text": "Placas de informação ao usuário desatualizadas (ilegível, desgastada).",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Saguão e Corredores",
+      "sceneDescription": "Uma placa fixa de direcionamento de linhas no saguão exibe rotas antigas, com letras desbotadas e trechos ilegíveis.",
+      "imagePath": "/images/nc/nc-056.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5",
+        "propSocicam": "1.B.5",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-057",
+      "rowNumber": 58,
+      "text": "Painéis eletrônicos quebrados ou com falhas.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Saguão Central",
+      "sceneDescription": "O painel luminoso eletrônico de partidas acima das catracas está com metade dos LEDs apagados e falhas na exibição do texto.",
+      "imagePath": "/images/nc/nc-057.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-058",
+      "rowNumber": 59,
+      "text": "Informações de horários de ônibus ausentes ou inconsistentes.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Bilheterias e Plataformas",
+      "sceneDescription": "No quadro de horários de ônibus, faltam tabelas de diversas linhas e os horários impressos divergem das partidas reais.",
+      "imagePath": "/images/nc/nc-058.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-059",
+      "rowNumber": 60,
+      "text": "Numeração de plataformas apagada, confusa ou ausente.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Plataformas de Embarque",
+      "sceneDescription": "As placas com os números das plataformas de embarque estão apagadas ou faltando em algumas baias, confundindo os passageiros.",
+      "imagePath": "/images/nc/nc-059.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5.2",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-060",
+      "rowNumber": 61,
+      "text": "Sinalização horizontal e vertical insuficiente ou inexistente.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Pátio e Circulação",
+      "sceneDescription": "As setas pintadas no chão e as placas verticais de sentido de tráfego estão insuficientes ou apagadas ao longo da pista interna.",
+      "imagePath": "/images/nc/nc-060.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5.2",
+        "propSocicam": "1.B.5",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-061",
+      "rowNumber": 62,
+      "text": "Acúmulo de veículos impedindo circulação.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Pátio de Ônibus",
+      "sceneDescription": "Diversos ônibus estacionados em fila dupla fora das baias bloqueiam parcialmente a passagem de outros veículos e pedestres.",
+      "imagePath": "/images/nc/nc-061.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-062",
+      "rowNumber": 63,
+      "text": "Falta de controle de acesso a plataformas.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.4 Sistema de controle e informações ao usuário",
+      "sector": "Plataformas de Embarque",
+      "sceneDescription": "As cancelas ou catracas de acesso à plataforma estão abertas sem operador ou controle eletrônico, permitindo circulação livre na pista.",
+      "imagePath": "/images/nc/nc-062.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.5",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-063",
+      "rowNumber": 64,
+      "text": "Elevadores, especialmente para PCD, e plataformas inoperantes ou sem manutenção.",
+      "originalCategory": "3. EQUIPAMENTO PADRÃO",
+      "originalSubgroup": "3.5 Equipamentos de deslocamento (horizontal e vertical)",
+      "sector": "Circulação Vertical",
+      "sceneDescription": "O elevador de acesso ao mezanino está com a porta bloqueada por cavalete e placa de 'fora de serviço' sem previsão de reparo.",
+      "imagePath": "/images/nc/nc-063.svg",
+      "metadata": {
+        "tipo": "PAD",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.5",
+        "propSocicam": "1.B.7",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-064",
+      "rowNumber": 65,
+      "text": "Caixa d’água sem limpeza ou tampa.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.1 Instalações Sanitárias Exteriores (Água)",
+      "sector": "Área Externa / Reservatório",
+      "sceneDescription": "No topo da casa de máquinas externa, o reservatório de água do terminal aparece com a tampa entreaberta e acúmulo de sujeira ao redor.",
+      "imagePath": "/images/nc/nc-064.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.8.1",
+        "propSocicam": "1.A.8.1",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-065",
+      "rowNumber": 66,
+      "text": "Iluminação de emergência insuficiente ou inoperante.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Corredores Internos",
+      "sceneDescription": "Durante simulação de queda de energia, as luminárias de emergência instaladas nas paredes permanecem apagadas ou iluminam por poucos segundos.",
+      "imagePath": "/images/nc/nc-065.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-066",
+      "rowNumber": 67,
+      "text": "Painéis elétricos sem proteção ou com fiação exposta.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Sala Técnica / Corredores",
+      "sceneDescription": "Um quadro de disjuntores instalado em área de circulação está sem tampa interna de proteção, deixando barramentos e fios energizados expostos.",
+      "imagePath": "/images/nc/nc-066.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-067",
+      "rowNumber": 68,
+      "text": "Painéis elétricos abertos ou sem identificação.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Área Operacional",
+      "sceneDescription": "A porta metálica de um painel elétrico no corredor está destrancada e aberta, e nenhum disjuntor possui etiqueta identificando o circuito.",
+      "imagePath": "/images/nc/nc-067.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-068",
+      "rowNumber": 69,
+      "text": "Fiação exposta, improvisada ou danificada.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Plataformas e Quiosques",
+      "sceneDescription": "Próximo aos quiosques, há fios elétricos desencapados, emendas com fita isolante improvisada e extensões penduradas no teto.",
+      "imagePath": "/images/nc/nc-068.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-069",
+      "rowNumber": 70,
+      "text": "Iluminação insuficiente nas plataformas, salas de embarque e acessos.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Plataformas e Salas",
+      "sceneDescription": "No período noturno, a plataforma 4 e o corredor de embarque apresentam trechos escuros com nível de iluminação muito abaixo do conforto visual.",
+      "imagePath": "/images/nc/nc-069.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-070",
+      "rowNumber": 71,
+      "text": "Luminárias inoperantes em áreas críticas (banheiro, rampa, escada).",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Sanitários e Rampas",
+      "sceneDescription": "Em cima da rampa de acesso e dentro de um dos banheiros, as luminárias do teto estão queimadas e piscando.",
+      "imagePath": "/images/nc/nc-070.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-071",
+      "rowNumber": 72,
+      "text": "Falta de iluminação de emergência em locais obrigatórios.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.2 Instalações elétricas normal e de emergência",
+      "sector": "Escadas e Saídas",
+      "sceneDescription": "Na escada interna e no corredor dos fundos, não há nenhuma luminária autônoma de emergência instalada nas paredes.",
+      "imagePath": "/images/nc/nc-071.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.2",
+        "propSocicam": "1.B.4.2",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-072",
+      "rowNumber": 73,
+      "text": "Falta de manutenção da rede de esgoto.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.3 Instalações Sanitárias Exteriores (Esgoto)",
+      "sector": "Área Externa / Esgoto",
+      "sceneDescription": "As caixas de passagem e tubulações externas de esgoto apresentam entupimento recorrente e falta de limpeza preventiva.",
+      "imagePath": "/images/nc/nc-072.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.8.2",
+        "propSocicam": "1.A.8.2",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-073",
+      "rowNumber": 74,
+      "text": "Mau cheiro em instalações sanitárias.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.3 Instalações Sanitárias Exteriores (Esgoto)",
+      "sector": "Sanitários",
+      "sceneDescription": "Ao entrar no bloco de sanitários, sente-se um odor forte e persistente de esgoto vindo dos ralos mesmo após a limpeza superficial.",
+      "imagePath": "/images/nc/nc-073.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.8.2",
+        "propSocicam": "1.A.8.2",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-074",
+      "rowNumber": 75,
+      "text": "Descarga irregular de esgoto ou efluentes.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.3 Instalações Sanitárias Exteriores (Esgoto)",
+      "sector": "Pátio Externo",
+      "sceneDescription": "Próximo aos fundos do terminal, água turva com odor de esgoto escorre a céu aberto para a galeria externa.",
+      "imagePath": "/images/nc/nc-074.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.8.2",
+        "propSocicam": "1.A.8.2",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-075",
+      "rowNumber": 76,
+      "text": "Falta de áudio/vídeo nos painéis de informação.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Saguão Central",
+      "sceneDescription": "O monitor informativo exibe apenas imagem congelada sem áudio dos avisos, enquanto outro telão tem som mas a tela está preta.",
+      "imagePath": "/images/nc/nc-075.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.5",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-076",
+      "rowNumber": 77,
+      "text": "Painéis de informação inoperantes.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Saguão Central",
+      "sceneDescription": "Os principais painéis digitais de informação ao passageiro estão completamente desligados e com tela apagada.",
+      "imagePath": "/images/nc/nc-076.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.4.4",
+        "criticidade": "Crítico",
+        "prazoRecomendadoDias": "0-3",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-077",
+      "rowNumber": 78,
+      "text": "Áreas criticas sem cobertura de câmeras de vigilância.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Pátio e Acessos Laterais",
+      "sceneDescription": "O corredor lateral de acesso e os fundos do terminal não possuem nenhuma câmera de monitoramento instalada no campo visual.",
+      "imagePath": "/images/nc/nc-077.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.4.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-078",
+      "rowNumber": 79,
+      "text": "Monitoramento por CFTV insuficiente (Câmeras com ângulo ruim, inoperantes ou sem gravação).",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Centro de Controle (CCO)",
+      "sceneDescription": "Na tela do monitoramento por câmeras, duas câmeras apontam para uma parede, uma está sem sinal e o gravador não armazena imagens.",
+      "imagePath": "/images/nc/nc-078.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.4.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-079",
+      "rowNumber": 80,
+      "text": "Roteadores expostos ou sem proteção.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Área Operacional / TI",
+      "sceneDescription": "Em um corredor acessível ao público, o roteador e os cabos de rede estão pendurados na parede fora de rack fechado.",
+      "imagePath": "/images/nc/nc-079.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.4.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-080",
+      "rowNumber": 81,
+      "text": "Sistema de som inoperante ou inaudível.",
+      "originalCategory": "4. EQUIPAMENTO PADRÃO/SEGURANÇA",
+      "originalSubgroup": "4.4 Comunicação, planta telefônica, monitoração e CFTV",
+      "sector": "Plataformas e Saguão",
+      "sceneDescription": "Os alto-falantes do sistema de sonorização do terminal estão mudos ou com chiado que torna incompreensível qualquer anúncio de embarque.",
+      "imagePath": "/images/nc/nc-080.svg",
+      "metadata": {
+        "tipo": "P/S",
+        "fundamento": "ANEXO V",
+        "referencia": "1.B.4.4",
+        "propSocicam": "1.B.4.4",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-081",
+      "rowNumber": 82,
+      "text": "Ausência de guarda-volumes ou funcionamento irregular.",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalSubgroup": "5.1 Guarda-Volumes",
+      "sector": "Saguão de Apoio",
+      "sceneDescription": "A área destinada a guarda-volumes está fechada com cadeado em pleno horário comercial, sem atendimento ao usuário.",
+      "imagePath": "/images/nc/nc-081.svg",
+      "metadata": {
+        "tipo": "SAU",
+        "fundamento": "RES 46/2009",
+        "referencia": "art. 67 a 72",
+        "propSocicam": "Anexo III",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-082",
+      "rowNumber": 83,
+      "text": "Falta de serviço de achados e perdidos.",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalSubgroup": "5.2 Serviço de Informação",
+      "sector": "Balcão de Informações",
+      "sceneDescription": "Um passageiro procura recuperar uma mochila esquecida e é informado de que o terminal não mantém setor de achados e perdidos.",
+      "imagePath": "/images/nc/nc-082.svg",
+      "metadata": {
+        "tipo": "SAU",
+        "fundamento": "RES 46/2009",
+        "referencia": "art. 98 a 101",
+        "propSocicam": "Anexo III",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-083",
+      "rowNumber": 84,
+      "text": "Bebedouros ausentes ou quebrados.",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalSubgroup": "5.3 Bebedouros",
+      "sector": "Saguão Central",
+      "sceneDescription": "O bebedouro próximo aos sanitários está com a torneira quebrada e sem jato de água, enquanto outro ponto previsto está vazio.",
+      "imagePath": "/images/nc/nc-083.svg",
+      "metadata": {
+        "tipo": "SAU",
+        "fundamento": "RES 46/2009",
+        "referencia": "art. 17",
+        "propSocicam": "Anexo III",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-084",
+      "rowNumber": 85,
+      "text": "Área de alimentação desorganizada ou não regularizada.",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalSubgroup": "5.4 Alimentação e Conveniência",
+      "sector": "Praça de Alimentação",
+      "sceneDescription": "Na área de lanchonetes e conveniência, mesas invadem o corredor de circulação e há mercadorias expostas de forma desorganizada.",
+      "imagePath": "/images/nc/nc-084.svg",
+      "metadata": {
+        "tipo": "SAU",
+        "fundamento": "RES 46/2009",
+        "referencia": "art. 17",
+        "propSocicam": "Anexo III",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-085",
+      "rowNumber": 86,
+      "text": "Falta de espaço adequado para idosos, gestantes e PCD.",
+      "originalCategory": "5. SERVIÇOS DE APOIO AO USUÁRIO",
+      "originalSubgroup": "5.5 Estacionamento e acessibilidade",
+      "sector": "Estacionamento e Espera",
+      "sceneDescription": "Na área de espera e no estacionamento próximo à entrada, não há assentos nem vagas reservadas sinalizadas para idosos, gestantes e PCD.",
+      "imagePath": "/images/nc/nc-085.svg",
+      "metadata": {
+        "tipo": "SAU",
+        "fundamento": "RES 46/2009",
+        "referencia": "art. 53",
+        "propSocicam": "Anexo III",
+        "criticidade": "Moderada",
+        "prazoRecomendadoDias": "30-45",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-086",
+      "rowNumber": 87,
+      "text": "Ausência de responsávelou encarregado da Concessionária no Terminal.",
+      "originalCategory": "6. ADMINISTRAÇÃO E GOVERNANÇA DO TERMINAL",
+      "originalSubgroup": "6.1 Gestão do Terminal Concedido",
+      "sector": "Administração do Terminal",
+      "sceneDescription": "Durante a fiscalização em horário operacional, não há nenhum encarregado ou responsável da concessionária presente para responder pelo terminal.",
+      "imagePath": "/images/nc/nc-086.svg",
+      "metadata": {
+        "tipo": "ADM",
+        "fundamento": "ANEXO VI",
+        "referencia": "Anexo VI",
+        "propSocicam": "Anexo VI",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-087",
+      "rowNumber": 88,
+      "text": "Falta de registro de manutenção preventiva no Terminal.",
+      "originalCategory": "6. ADMINISTRAÇÃO E GOVERNANÇA DO TERMINAL",
+      "originalSubgroup": "6.1 Gestão do Terminal Concedido",
+      "sector": "Administração do Terminal",
+      "sceneDescription": "A administração não apresenta planilhas, ordens de serviço ou relatórios comprovando a execução das manutenções preventivas mensais.",
+      "imagePath": "/images/nc/nc-087.svg",
+      "metadata": {
+        "tipo": "ADM",
+        "fundamento": "ANEXO VI",
+        "referencia": "Anexo VI",
+        "propSocicam": "Anexo VI",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-088",
+      "rowNumber": 89,
+      "text": "Indicadores operacionais não monitorados pela Concessionária.",
+      "originalCategory": "6. ADMINISTRAÇÃO E GOVERNANÇA DO TERMINAL",
+      "originalSubgroup": "6.1 Gestão do Terminal Concedido",
+      "sector": "Administração / CCO",
+      "sceneDescription": "O painel gerencial da concessionária não possui registros atualizados de indicadores operacionais (pontualidade, limpeza e ocorrências).",
+      "imagePath": "/images/nc/nc-088.svg",
+      "metadata": {
+        "tipo": "ADM",
+        "fundamento": "ANEXO VI",
+        "referencia": "Anexo VI",
+        "propSocicam": "Anexo VI",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    },
+    {
+      "id": "NC-089",
+      "rowNumber": 90,
+      "text": "Bueiros (canaletas, câmaras, valetas, etc.) obstruídos.",
+      "originalCategory": "2. INFRAESTRUTURA",
+      "originalSubgroup": "2.9 Águas chuva e de superfície",
+      "sector": "Pátio e Drenagem",
+      "sceneDescription": "As grelhas dos bueiros e canaletas de água da chuva ao longo da pista estão entupidas por folhas, terra e lixo acumulado.",
+      "imagePath": "/images/nc/nc-089.svg",
+      "metadata": {
+        "tipo": "INF",
+        "fundamento": "ANEXO V",
+        "referencia": "1.A.12",
+        "propSocicam": "1.A.12",
+        "criticidade": "Grave",
+        "prazoRecomendadoDias": "7-15",
+        "manutencaoCorretivaDias": "",
+        "manutencaoPreventiva": ""
+      }
+    }
+  ]
+}

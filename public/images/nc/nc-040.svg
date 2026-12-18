@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#60a5fa"/>
+        <stop offset="65%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#fef3c7"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="450" fill="url(#sky)"/>
+    <rect x="0" y="255" width="800" height="60" fill="#94a3b8"/>
+    <rect x="0" y="315" width="800" height="135" fill="#475569"/>
+    <rect x="0" y="310" width="800" height="10" fill="#facc15"/>
+    <!-- Terminal canopy silhouette -->
+    <polygon points="30,115 770,115 740,145 60,145" fill="#334155"/>
+    <rect x="110" y="145" width="22" height="165" fill="#64748b"/>
+    <rect x="668" y="145" width="22" height="165" fill="#64748b"/>
+    <!-- Background bus -->
+    <rect x="470" y="205" width="250" height="92" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+    <rect x="485" y="220" width="52" height="32" rx="4" fill="#38bdf8"/>
+    <rect x="545" y="220" width="52" height="32" rx="4" fill="#38bdf8"/>
+    <rect x="605" y="220" width="52" height="32" rx="4" fill="#38bdf8"/>
+    <rect x="665" y="220" width="42" height="32" rx="4" fill="#1e293b"/>
+    <circle cx="525" cy="297" r="18" fill="#1e293b"/>
+    <circle cx="665" cy="297" r="18" fill="#1e293b"/>
+    
+  
+        <rect x="190" y="160" width="240" height="150" fill="none" stroke="#475569" stroke-width="6"/>
+        <g stroke="#334155" stroke-width="4">
+          <line x1="220" y1="160" x2="220" y2="310"/>
+          <line x1="250" y1="160" x2="262" y2="310"/>
+          <line x1="280" y1="160" x2="270" y2="310"/>
+          <line x1="310" y1="160" x2="324" y2="310"/>
+          <line x1="340" y1="160" x2="340" y2="310"/>
+          <line x1="370" y1="160" x2="386" y2="310"/>
+          <line x1="400" y1="160" x2="400" y2="310"/>
+        </g>
+        <path d="M190,225 Q310,245 430,220" fill="none" stroke="#7c2d12" stroke-width="5"/>
+        
+  
+    <g transform="translate(36, 200)">
+      <ellipse cx="42" cy="185" rx="34" ry="8" fill="#0f172a" opacity="0.25"/>
+      <rect x="24" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="44" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="18" y="54" width="48" height="62" rx="10" fill="#2563eb"/>
+      <rect x="22" y="58" width="40" height="54" rx="6" fill="#a3e635"/>
+      <rect x="22" y="74" width="40" height="7" fill="#e2e8f0"/>
+      <rect x="22" y="92" width="40" height="7" fill="#e2e8f0"/>
+      <circle cx="42" cy="34" r="17" fill="#eab38f"/>
+      <path d="M23,30 Q42,8 61,30 Z" fill="#facc15"/>
+      <rect x="20" y="28" width="46" height="5" rx="2" fill="#eab308"/>
+      <rect x="54" y="78" width="26" height="32" rx="2" fill="#1e3a8a" transform="rotate(-12 54 78)"/>
+    </g>
+    
+</svg>

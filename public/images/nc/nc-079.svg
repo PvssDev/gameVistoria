@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+        <rect width="800" height="450" fill="#334155"/>
+        <rect x="0" y="0" width="800" height="65" fill="#1e293b"/>
+        <rect x="0" y="315" width="800" height="135" fill="#475569"/>
+        <line x1="0" y1="45" x2="800" y2="45" stroke="#64748b" stroke-width="6"/>
+        <line x1="0" y1="56" x2="800" y2="56" stroke="#94a3b8" stroke-width="3"/>
+        
+  
+        <rect x="210" y="100" width="170" height="115" rx="6" fill="#0f172a" stroke="#64748b" stroke-width="4"/>
+        <rect x="410" y="100" width="170" height="115" rx="6" fill="#0f172a" stroke="#64748b" stroke-width="4"/>
+        <rect x="224" y="114" width="142" height="87" fill="#1e293b"/>
+        <rect x="424" y="114" width="142" height="87" fill="#020617"/>
+        <path d="M245,140 L345,180 M345,140 L245,180" stroke="#ef4444" stroke-width="4"/>
+        <circle cx="495" cy="158" r="24" fill="none" stroke="#f59e0b" stroke-width="4"/>
+        <line x1="478" y1="141" x2="512" y2="175" stroke="#f59e0b" stroke-width="4"/>
+        <rect x="290" y="245" width="190" height="36" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M320,281 Q335,318 370,305 M440,281 Q455,318 480,305" fill="none" stroke="#38bdf8" stroke-width="4"/>
+        
+  
+    <g transform="translate(36, 200)">
+      <ellipse cx="42" cy="185" rx="34" ry="8" fill="#0f172a" opacity="0.25"/>
+      <rect x="24" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="44" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="18" y="54" width="48" height="62" rx="10" fill="#2563eb"/>
+      <rect x="22" y="58" width="40" height="54" rx="6" fill="#a3e635"/>
+      <rect x="22" y="74" width="40" height="7" fill="#e2e8f0"/>
+      <rect x="22" y="92" width="40" height="7" fill="#e2e8f0"/>
+      <circle cx="42" cy="34" r="17" fill="#eab38f"/>
+      <path d="M23,30 Q42,8 61,30 Z" fill="#facc15"/>
+      <rect x="20" y="28" width="46" height="5" rx="2" fill="#eab308"/>
+      <rect x="54" y="78" width="26" height="32" rx="2" fill="#1e3a8a" transform="rotate(-12 54 78)"/>
+    </g>
+    
+</svg>

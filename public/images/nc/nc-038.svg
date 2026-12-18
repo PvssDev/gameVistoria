@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0b1324"/>
+            <stop offset="65%" stop-color="#17243d"/>
+            <stop offset="100%" stop-color="#1e293b"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="450" fill="url(#sky)"/>
+        <circle cx="690" cy="70" r="24" fill="#e2e8f0" opacity="0.2"/>
+        <rect x="0" y="295" width="800" height="155" fill="#1e2530"/>
+        <rect x="0" y="295" width="800" height="10" fill="#475569"/>
+        
+  
+        <rect x="210" y="95" width="12" height="205" fill="#475569"/>
+        <path d="M216,95 L268,95 L278,108 L216,108 Z" fill="#64748b"/>
+        <rect x="520" y="95" width="12" height="205" fill="#475569"/>
+        <path d="M526,95 L578,95 L588,108 L526,108 Z" fill="#64748b"/>
+        <circle cx="268" cy="112" r="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+        <circle cx="578" cy="112" r="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+        <ellipse cx="380" cy="365" rx="220" ry="42" fill="#020617" opacity="0.6"/>
+        
+  
+    <g transform="translate(36, 200)">
+      <ellipse cx="42" cy="185" rx="34" ry="8" fill="#0f172a" opacity="0.25"/>
+      <rect x="24" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="44" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="18" y="54" width="48" height="62" rx="10" fill="#2563eb"/>
+      <rect x="22" y="58" width="40" height="54" rx="6" fill="#a3e635"/>
+      <rect x="22" y="74" width="40" height="7" fill="#e2e8f0"/>
+      <rect x="22" y="92" width="40" height="7" fill="#e2e8f0"/>
+      <circle cx="42" cy="34" r="17" fill="#eab38f"/>
+      <path d="M23,30 Q42,8 61,30 Z" fill="#facc15"/>
+      <rect x="20" y="28" width="46" height="5" rx="2" fill="#eab308"/>
+      <rect x="54" y="78" width="26" height="32" rx="2" fill="#1e3a8a" transform="rotate(-12 54 78)"/>
+    </g>
+    
+</svg>

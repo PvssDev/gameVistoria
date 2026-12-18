@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#cbd5e1"/>
+            <stop offset="100%" stop-color="#94a3b8"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="450" fill="url(#wall)"/>
+        <polygon points="0,0 800,0 740,75 60,75" fill="#e2e8f0"/>
+        <rect x="0" y="310" width="800" height="140" fill="#64748b"/>
+        <g stroke="#475569" stroke-width="1.5" opacity="0.35">
+          <line x1="0" y1="345" x2="800" y2="345"/>
+          <line x1="0" y1="385" x2="800" y2="385"/>
+          <line x1="120" y1="310" x2="70" y2="450"/>
+          <line x1="260" y1="310" x2="225" y2="450"/>
+          <line x1="400" y1="310" x2="400" y2="450"/>
+          <line x1="540" y1="310" x2="575" y2="450"/>
+          <line x1="680" y1="310" x2="730" y2="450"/>
+        </g>
+        
+  
+        <rect x="310" y="75" width="90" height="245" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+        <polygon points="310,245 362,258 345,320 310,320" fill="#475569"/>
+        <line x1="325" y1="252" x2="325" y2="318" stroke="#9a3412" stroke-width="5"/>
+        <line x1="342" y1="260" x2="342" y2="318" stroke="#9a3412" stroke-width="5"/>
+        <line x1="316" y1="280" x2="352" y2="280" stroke="#7c2d12" stroke-width="3"/>
+        <polygon points="435,325 475,310 495,335 450,342" fill="#cbd5e1"/>
+        <polygon points="510,330 545,322 558,342 522,346" fill="#cbd5e1"/>
+        
+  
+    <g transform="translate(36, 200)">
+      <ellipse cx="42" cy="185" rx="34" ry="8" fill="#0f172a" opacity="0.25"/>
+      <rect x="24" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="44" y="112" width="16" height="70" rx="5" fill="#1e293b"/>
+      <rect x="18" y="54" width="48" height="62" rx="10" fill="#2563eb"/>
+      <rect x="22" y="58" width="40" height="54" rx="6" fill="#a3e635"/>
+      <rect x="22" y="74" width="40" height="7" fill="#e2e8f0"/>
+      <rect x="22" y="92" width="40" height="7" fill="#e2e8f0"/>
+      <circle cx="42" cy="34" r="17" fill="#eab38f"/>
+      <path d="M23,30 Q42,8 61,30 Z" fill="#facc15"/>
+      <rect x="20" y="28" width="46" height="5" rx="2" fill="#eab308"/>
+      <rect x="54" y="78" width="26" height="32" rx="2" fill="#1e3a8a" transform="rotate(-12 54 78)"/>
+    </g>
+    
+</svg>
